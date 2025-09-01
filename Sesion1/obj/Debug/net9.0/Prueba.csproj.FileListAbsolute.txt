@@ -1,0 +1,14 @@
+c:\Users\bisma\Documents\UAM\ProgEstructurada\cs\Prueba\bin\Debug\net9.0\Prueba.exe
+c:\Users\bisma\Documents\UAM\ProgEstructurada\cs\Prueba\bin\Debug\net9.0\Prueba.deps.json
+c:\Users\bisma\Documents\UAM\ProgEstructurada\cs\Prueba\bin\Debug\net9.0\Prueba.runtimeconfig.json
+c:\Users\bisma\Documents\UAM\ProgEstructurada\cs\Prueba\bin\Debug\net9.0\Prueba.dll
+c:\Users\bisma\Documents\UAM\ProgEstructurada\cs\Prueba\bin\Debug\net9.0\Prueba.pdb
+c:\Users\bisma\Documents\UAM\ProgEstructurada\cs\Prueba\obj\Debug\net9.0\Prueba.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\bisma\Documents\UAM\ProgEstructurada\cs\Prueba\obj\Debug\net9.0\Prueba.AssemblyInfoInputs.cache
+c:\Users\bisma\Documents\UAM\ProgEstructurada\cs\Prueba\obj\Debug\net9.0\Prueba.AssemblyInfo.cs
+c:\Users\bisma\Documents\UAM\ProgEstructurada\cs\Prueba\obj\Debug\net9.0\Prueba.csproj.CoreCompileInputs.cache
+c:\Users\bisma\Documents\UAM\ProgEstructurada\cs\Prueba\obj\Debug\net9.0\Prueba.dll
+c:\Users\bisma\Documents\UAM\ProgEstructurada\cs\Prueba\obj\Debug\net9.0\refint\Prueba.dll
+c:\Users\bisma\Documents\UAM\ProgEstructurada\cs\Prueba\obj\Debug\net9.0\Prueba.pdb
+c:\Users\bisma\Documents\UAM\ProgEstructurada\cs\Prueba\obj\Debug\net9.0\Prueba.genruntimeconfig.cache
+c:\Users\bisma\Documents\UAM\ProgEstructurada\cs\Prueba\obj\Debug\net9.0\ref\Prueba.dll

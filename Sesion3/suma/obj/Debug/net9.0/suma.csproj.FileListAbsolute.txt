@@ -1,0 +1,14 @@
+C:\Users\bisma\Documents\UAM\ProgEstructurada\cs\Sesion3\suma\bin\Debug\net9.0\suma.exe
+C:\Users\bisma\Documents\UAM\ProgEstructurada\cs\Sesion3\suma\bin\Debug\net9.0\suma.deps.json
+C:\Users\bisma\Documents\UAM\ProgEstructurada\cs\Sesion3\suma\bin\Debug\net9.0\suma.runtimeconfig.json
+C:\Users\bisma\Documents\UAM\ProgEstructurada\cs\Sesion3\suma\bin\Debug\net9.0\suma.dll
+C:\Users\bisma\Documents\UAM\ProgEstructurada\cs\Sesion3\suma\bin\Debug\net9.0\suma.pdb
+C:\Users\bisma\Documents\UAM\ProgEstructurada\cs\Sesion3\suma\obj\Debug\net9.0\suma.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bisma\Documents\UAM\ProgEstructurada\cs\Sesion3\suma\obj\Debug\net9.0\suma.AssemblyInfoInputs.cache
+C:\Users\bisma\Documents\UAM\ProgEstructurada\cs\Sesion3\suma\obj\Debug\net9.0\suma.AssemblyInfo.cs
+C:\Users\bisma\Documents\UAM\ProgEstructurada\cs\Sesion3\suma\obj\Debug\net9.0\suma.csproj.CoreCompileInputs.cache
+C:\Users\bisma\Documents\UAM\ProgEstructurada\cs\Sesion3\suma\obj\Debug\net9.0\suma.dll
+C:\Users\bisma\Documents\UAM\ProgEstructurada\cs\Sesion3\suma\obj\Debug\net9.0\refint\suma.dll
+C:\Users\bisma\Documents\UAM\ProgEstructurada\cs\Sesion3\suma\obj\Debug\net9.0\suma.pdb
+C:\Users\bisma\Documents\UAM\ProgEstructurada\cs\Sesion3\suma\obj\Debug\net9.0\suma.genruntimeconfig.cache
+C:\Users\bisma\Documents\UAM\ProgEstructurada\cs\Sesion3\suma\obj\Debug\net9.0\ref\suma.dll

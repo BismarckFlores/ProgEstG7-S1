@@ -1,0 +1,14 @@
+C:\Users\bisma\Documents\UAM\ProgEstructurada\cs\Sesion3\MayorYMenor\bin\Debug\net9.0\MayorYMenor.exe
+C:\Users\bisma\Documents\UAM\ProgEstructurada\cs\Sesion3\MayorYMenor\bin\Debug\net9.0\MayorYMenor.deps.json
+C:\Users\bisma\Documents\UAM\ProgEstructurada\cs\Sesion3\MayorYMenor\bin\Debug\net9.0\MayorYMenor.runtimeconfig.json
+C:\Users\bisma\Documents\UAM\ProgEstructurada\cs\Sesion3\MayorYMenor\bin\Debug\net9.0\MayorYMenor.dll
+C:\Users\bisma\Documents\UAM\ProgEstructurada\cs\Sesion3\MayorYMenor\bin\Debug\net9.0\MayorYMenor.pdb
+C:\Users\bisma\Documents\UAM\ProgEstructurada\cs\Sesion3\MayorYMenor\obj\Debug\net9.0\MayorYMenor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bisma\Documents\UAM\ProgEstructurada\cs\Sesion3\MayorYMenor\obj\Debug\net9.0\MayorYMenor.AssemblyInfoInputs.cache
+C:\Users\bisma\Documents\UAM\ProgEstructurada\cs\Sesion3\MayorYMenor\obj\Debug\net9.0\MayorYMenor.AssemblyInfo.cs
+C:\Users\bisma\Documents\UAM\ProgEstructurada\cs\Sesion3\MayorYMenor\obj\Debug\net9.0\MayorYMenor.csproj.CoreCompileInputs.cache
+C:\Users\bisma\Documents\UAM\ProgEstructurada\cs\Sesion3\MayorYMenor\obj\Debug\net9.0\MayorYMenor.dll
+C:\Users\bisma\Documents\UAM\ProgEstructurada\cs\Sesion3\MayorYMenor\obj\Debug\net9.0\refint\MayorYMenor.dll
+C:\Users\bisma\Documents\UAM\ProgEstructurada\cs\Sesion3\MayorYMenor\obj\Debug\net9.0\MayorYMenor.pdb
+C:\Users\bisma\Documents\UAM\ProgEstructurada\cs\Sesion3\MayorYMenor\obj\Debug\net9.0\MayorYMenor.genruntimeconfig.cache
+C:\Users\bisma\Documents\UAM\ProgEstructurada\cs\Sesion3\MayorYMenor\obj\Debug\net9.0\ref\MayorYMenor.dll
